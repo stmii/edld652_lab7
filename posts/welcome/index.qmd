@@ -1,11 +1,11 @@
 ---
 title: "Welcome To My Blog"
-author: "Tristan O'Malley"
+author: "Steven Todd McIntyre II"
 date: "2026-02-15"
 categories: [news]
 ---
 
-This is the first post in a Quarto blog. Welcome!
+What a neat thumbnail.
 
 ![](thumbnail.jpg)
 

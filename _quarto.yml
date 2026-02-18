@@ -18,5 +18,10 @@ format:
       - brand
     css: styles.css
 
+execute: 
+  echo: true
+  warning: false
+  message: false
+
 editor: visual
 
